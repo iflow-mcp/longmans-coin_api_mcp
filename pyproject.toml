@@ -1,5 +1,5 @@
 [project]
-name = "coin-api-mcp"
+name = "iflow-mcp_longmans_coin-api-mcp"
 version = "0.1.0"
 description = "the crypto api"
 readme = "README.md"
